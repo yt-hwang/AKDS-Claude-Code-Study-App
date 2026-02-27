@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Claude Code 스터디 가이드</title>
+  <title>AKDS Claude Code 스터디 가이드</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
@@ -375,6 +375,35 @@
 
     .reset-btn:hover { border-color: var(--red); color: var(--red); }
 
+    .community-banner {
+      max-width: 900px;
+      margin: 24px auto 0;
+      padding: 0 24px;
+    }
+
+    .community-banner-inner {
+      background: linear-gradient(135deg, rgba(192, 132, 252, 0.08), rgba(74, 222, 128, 0.06));
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+
+    .community-banner-inner .community-name {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .community-banner-inner .community-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
     @media (max-width: 640px) {
       .tabs { flex-wrap: wrap; }
       .tab { flex: 1; justify-content: center; min-width: 100px; }
@@ -393,6 +422,13 @@
       <span class="progress-text" id="progressText">0 / 54</span>
       <button class="reset-btn" onclick="resetProgress()">초기화</button>
     </div>
+  </div>
+</div>
+
+<div class="community-banner">
+  <div class="community-banner-inner">
+    <div class="community-name">Atlanta Korean Data Science Community</div>
+    <div class="community-desc">아틀란타 한인 데이터 사이언스 커뮤니티(AKDS) 회원들을 위한 Claude Code 학습 가이드입니다.<br>함께 배우고, 함께 성장합시다!</div>
   </div>
 </div>
 
