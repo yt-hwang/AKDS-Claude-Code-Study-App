@@ -1,316 +1,316 @@
-# Claude Code 스터디 가이드
+# Claude Code Study Guide
 
-체크리스트 형식의 단계별 학습 가이드입니다. 자신의 수준에 맞는 단계부터 시작하세요.
-
----
-
-## 1단계: 초보자 (Beginner)
-
-> Claude Code를 처음 접하는 분들을 위한 기초 과정입니다.
-
-### 1.1 환경 설정
-
-- [ ] **Node.js 설치하기**
-  - Claude Code는 Node.js 18 이상이 필요합니다.
-  - [nodejs.org](https://nodejs.org)에서 LTS 버전을 설치하세요.
-  - 설치 확인: `node --version`
-
-- [ ] **Claude Code 설치하기**
-  - 터미널에서 `npm install -g @anthropic-ai/claude-code` 명령어를 실행합니다.
-  - 설치 확인: `claude --version`
-
-- [ ] **API 키 또는 구독 인증 설정하기**
-  - 첫 실행 시 로그인 또는 API 키 입력이 필요합니다.
-  - `claude` 명령어를 실행하면 인증 과정이 안내됩니다.
-
-### 1.2 기본 명령어 익히기
-
-- [ ] **Claude Code 시작하기**
-  - 프로젝트 폴더로 이동한 뒤 `claude` 명령어를 입력하면 대화형 세션이 시작됩니다.
-  - 프롬프트에 자연어로 질문하거나 작업을 요청할 수 있습니다.
-
-- [ ] **`/help` 명령어 사용해보기**
-  - 사용 가능한 슬래시 명령어 목록과 도움말을 확인할 수 있습니다.
-  - 처음에는 어떤 명령어가 있는지 한번 쭉 읽어보세요.
-
-- [ ] **`/clear` 명령어 사용해보기**
-  - 현재 대화 컨텍스트를 초기화합니다.
-  - 새로운 주제로 대화할 때 유용합니다.
-
-- [ ] **Ctrl+C로 작업 중단하기**
-  - Claude가 작업 중일 때 Ctrl+C를 누르면 현재 작업을 중단할 수 있습니다.
-  - 잘못된 방향으로 가고 있다고 느낄 때 즉시 중단하세요.
-
-### 1.3 파일 다루기 기초
-
-- [ ] **파일 읽기 요청하기**
-  - "이 파일 읽어줘", "package.json 내용 보여줘" 같은 자연어로 요청합니다.
-  - Claude는 Read 도구를 사용해 파일 내용을 읽고 설명해줍니다.
-
-- [ ] **파일 생성 요청하기**
-  - "index.html 파일 만들어줘"처럼 요청하면 새 파일을 생성합니다.
-  - 생성 전에 Claude가 내용을 보여주고, 사용자가 승인하면 실행됩니다.
-
-- [ ] **파일 수정 요청하기**
-  - "이 함수의 이름을 바꿔줘", "버그 수정해줘" 등으로 요청합니다.
-  - Claude는 변경 사항을 diff 형태로 보여주어 어떤 부분이 바뀌는지 확인할 수 있습니다.
-
-- [ ] **권한(Permission) 시스템 이해하기**
-  - Claude가 파일을 수정하거나 명령어를 실행할 때 사용자에게 승인을 요청합니다.
-  - `Allow once` (한 번 허용), `Allow always` (항상 허용) 등의 옵션이 있습니다.
-  - 처음에는 하나씩 확인하면서 진행하는 것을 권장합니다.
-
-### 1.4 Git 기본 연동
-
-- [ ] **Git 상태 확인 요청하기**
-  - "git 상태 확인해줘"라고 요청하면 현재 변경 사항을 알려줍니다.
-
-- [ ] **커밋 요청하기**
-  - "변경사항 커밋해줘"라고 요청하면 Claude가 적절한 커밋 메시지를 작성합니다.
-  - `/commit` 슬래시 명령어를 사용할 수도 있습니다.
-
-- [ ] **Git diff 이해하기**
-  - Claude가 보여주는 변경 사항(diff)을 읽는 법을 익히세요.
-  - `+`는 추가된 줄, `-`는 삭제된 줄을 의미합니다.
-
-### 1.5 간단한 프로젝트 실습
-
-- [ ] **간단한 HTML 페이지 만들기**
-  - "Hello World를 표시하는 HTML 페이지 만들어줘"로 시작해보세요.
-
-- [ ] **코드 설명 요청하기**
-  - 기존 코드를 보여주고 "이 코드가 뭐하는 건지 설명해줘"라고 요청합니다.
-  - 모르는 코드를 이해하는 데 매우 유용합니다.
-
-- [ ] **에러 해결 요청하기**
-  - 에러 메시지를 붙여넣고 "이 에러 해결해줘"라고 요청합니다.
-  - Claude가 원인 분석과 해결 방법을 제시합니다.
+A step-by-step learning guide in checklist format. Start at the level that matches your experience.
 
 ---
 
-## 2단계: 중급자 (Intermediate)
+## Level 1: Beginner
 
-> 기본 사용법을 익힌 분들이 생산성을 높이는 과정입니다.
+> A foundational course for those new to Claude Code.
 
-### 2.1 CLAUDE.md 활용하기
+### 1.1 Environment Setup
 
-- [ ] **CLAUDE.md 파일의 역할 이해하기**
-  - 프로젝트 루트에 위치하는 설정 파일로, Claude에게 프로젝트 맥락을 제공합니다.
-  - 기술 스택, 코딩 컨벤션, 프로젝트 구조 등을 기록합니다.
+- [ ] **Install Node.js**
+  - Claude Code requires Node.js 18 or higher.
+  - Install the LTS version from [nodejs.org](https://nodejs.org).
+  - Verify installation: `node --version`
 
-- [ ] **프로젝트에 맞는 CLAUDE.md 작성하기**
-  - 사용 중인 프레임워크, 패키지 매니저, 테스트 도구 등을 명시합니다.
-  - 예: "이 프로젝트는 Next.js 14, TypeScript, pnpm을 사용합니다."
+- [ ] **Install Claude Code**
+  - Run `npm install -g @anthropic-ai/claude-code` in your terminal.
+  - Verify installation: `claude --version`
 
-- [ ] **코딩 컨벤션 지정하기**
-  - 네이밍 규칙, 들여쓰기 스타일, import 순서 등을 CLAUDE.md에 기록합니다.
-  - Claude가 코드를 생성할 때 이 규칙을 따릅니다.
+- [ ] **Set Up API Key or Subscription Auth**
+  - You will need to log in or enter an API key on first run.
+  - Run `claude` and follow the authentication prompts.
 
-### 2.2 효율적인 프롬프트 작성
+### 1.2 Learn Basic Commands
 
-- [ ] **구체적으로 요청하기**
-  - 나쁜 예: "로그인 기능 만들어줘"
-  - 좋은 예: "이메일과 비밀번호를 입력받는 로그인 폼을 React 컴포넌트로 만들어줘. 유효성 검사도 포함해줘."
+- [ ] **Launch Claude Code**
+  - Navigate to your project folder and type `claude` to start an interactive session.
+  - You can ask questions or request tasks in natural language.
 
-- [ ] **컨텍스트 제공하기**
-  - 관련 파일이나 코드를 먼저 언급하면 더 정확한 결과를 얻을 수 있습니다.
-  - "src/auth/login.ts 파일을 참고해서 회원가입 기능을 만들어줘"
+- [ ] **Try the `/help` Command**
+  - View the list of available slash commands and help information.
+  - Take a moment to read through all the available commands.
 
-- [ ] **단계적으로 요청하기**
-  - 큰 작업을 한 번에 요청하기보다 작은 단계로 나누어 요청하세요.
-  - 각 단계의 결과를 확인한 후 다음 단계로 진행합니다.
+- [ ] **Try the `/clear` Command**
+  - Resets the current conversation context.
+  - Useful when switching to a new topic.
 
-### 2.3 Plan Mode 활용하기
+- [ ] **Interrupt with Ctrl+C**
+  - Press Ctrl+C while Claude is working to stop the current task.
+  - Use it immediately when you feel things are going in the wrong direction.
 
-- [ ] **Plan Mode 개념 이해하기**
-  - 복잡한 작업을 수행하기 전에 Claude가 먼저 계획을 세우는 모드입니다.
-  - 코드를 바로 수정하지 않고, 어떤 파일을 어떻게 변경할지 계획서를 작성합니다.
+### 1.3 File Basics
 
-- [ ] **Plan Mode로 기능 설계하기**
-  - 대규모 기능 추가 시 "먼저 계획을 세워줘"라고 요청합니다.
-  - 계획을 검토한 후 승인하면 Claude가 실행합니다.
+- [ ] **Request File Reading**
+  - Use natural language like "Read this file" or "Show me the contents of package.json".
+  - Claude uses the Read tool to read and explain file contents.
 
-- [ ] **계획 수정 요청하기**
-  - 계획이 마음에 들지 않으면 수정을 요청할 수 있습니다.
-  - "데이터베이스는 PostgreSQL 대신 SQLite를 사용해줘" 등으로 방향을 조정하세요.
+- [ ] **Request File Creation**
+  - Ask "Create an index.html file" and Claude will generate a new file.
+  - Claude shows the content for your approval before writing.
 
-### 2.4 멀티 파일 작업
+- [ ] **Request File Edits**
+  - Ask "Rename this function" or "Fix this bug".
+  - Claude shows changes in diff format so you can see what will change.
 
-- [ ] **여러 파일 동시에 수정하기**
-  - "모든 컴포넌트에서 console.log를 제거해줘" 같은 일괄 수정을 요청할 수 있습니다.
-  - Claude가 관련 파일을 찾아서 하나씩 수정합니다.
+- [ ] **Understand the Permission System**
+  - Claude asks for approval before modifying files or running commands.
+  - Options include `Allow once` and `Allow always`.
+  - Start by reviewing each action individually.
 
-- [ ] **리팩토링 요청하기**
-  - "이 모듈을 여러 파일로 분리해줘"처럼 구조 변경을 요청합니다.
-  - 변경 전후의 import 경로도 자동으로 업데이트됩니다.
+### 1.4 Basic Git Integration
 
-- [ ] **프로젝트 구조 파악하기**
-  - "이 프로젝트의 폴더 구조를 설명해줘"로 전체 구조를 파악합니다.
-  - 새로운 프로젝트에 투입되었을 때 빠르게 이해하는 데 유용합니다.
+- [ ] **Check Git Status**
+  - Ask "Check the git status" and Claude will show you the current changes.
 
-### 2.5 테스트와 디버깅
+- [ ] **Request a Commit**
+  - Ask "Commit the changes" and Claude will write an appropriate commit message.
+  - You can also use the `/commit` slash command.
 
-- [ ] **테스트 코드 생성 요청하기**
-  - "이 함수에 대한 유닛 테스트 작성해줘"로 테스트를 자동 생성합니다.
-  - 기존 테스트 패턴을 참고하여 일관된 스타일로 작성합니다.
+- [ ] **Understand Git Diff**
+  - Learn to read the diffs Claude shows you.
+  - `+` indicates added lines, `-` indicates removed lines.
 
-- [ ] **테스트 실행 및 수정 반복하기**
-  - "테스트 실행해줘" → 실패 시 "실패한 테스트 수정해줘"의 반복 흐름을 익힙니다.
-  - Claude가 에러 메시지를 분석하고 코드를 수정합니다.
+### 1.5 Simple Project Practice
 
-- [ ] **디버깅 워크플로우 익히기**
-  - 에러 로그를 공유하고 "원인을 분석해줘"로 시작합니다.
-  - Claude가 관련 코드를 탐색하며 문제의 근본 원인을 찾아냅니다.
+- [ ] **Create a Simple HTML Page**
+  - Try starting with "Create an HTML page that displays Hello World."
 
-### 2.6 Git 고급 연동
+- [ ] **Request Code Explanations**
+  - Share existing code and ask "Explain what this code does."
+  - Very useful for understanding unfamiliar codebases.
 
-- [ ] **브랜치 생성 및 전환 요청하기**
-  - "feature/login 브랜치 만들고 전환해줘"
-
-- [ ] **PR(Pull Request) 생성하기**
-  - "PR 만들어줘"라고 요청하면 제목과 설명을 자동 작성합니다.
-  - GitHub CLI(gh)가 설치되어 있어야 합니다.
-
-- [ ] **PR 리뷰 요청하기**
-  - 다른 사람의 PR을 Claude에게 리뷰하도록 요청할 수 있습니다.
-  - "이 PR의 변경사항을 리뷰해줘"
+- [ ] **Request Error Fixes**
+  - Paste an error message and ask "Fix this error."
+  - Claude will analyze the cause and suggest a solution.
 
 ---
 
-## 3단계: 숙련자 (Advanced)
+## Level 2: Intermediate
 
-> Claude Code의 고급 기능을 마스터하고 팀 생산성을 극대화하는 과정입니다.
+> For those who have learned the basics and want to boost productivity.
 
-### 3.1 커스텀 슬래시 명령어
+### 2.1 Using CLAUDE.md
 
-- [ ] **프로젝트별 커스텀 명령어 만들기**
-  - `.claude/commands/` 폴더에 마크다운 파일을 생성합니다.
-  - 예: `.claude/commands/deploy.md` → `/deploy`로 실행 가능합니다.
+- [ ] **Understand the Role of CLAUDE.md**
+  - A configuration file at the project root that provides Claude with project context.
+  - Record your tech stack, coding conventions, and project structure.
 
-- [ ] **팀 공유 명령어 설정하기**
-  - 팀원들이 공통으로 사용할 명령어를 Git에 포함시켜 공유합니다.
-  - 코드 리뷰, 배포, 테스트 등 반복 작업을 표준화할 수 있습니다.
+- [ ] **Write a CLAUDE.md for Your Project**
+  - Specify your framework, package manager, testing tools, and other details.
+  - Example: "This project uses Next.js 14, TypeScript, and pnpm."
 
-- [ ] **명령어에 변수($ARGUMENTS) 활용하기**
-  - 명령어 템플릿에 `$ARGUMENTS`를 사용하면 실행 시 인자를 전달할 수 있습니다.
-  - 예: `/review $ARGUMENTS` → `/review src/auth/login.ts`
+- [ ] **Define Coding Conventions**
+  - Record naming rules, indentation style, import order, etc. in CLAUDE.md.
+  - Claude will follow these rules when generating code.
 
-### 3.2 MCP 서버 연동
+### 2.2 Writing Effective Prompts
 
-- [ ] **MCP(Model Context Protocol) 개념 이해하기**
-  - 외부 도구와 데이터 소스를 Claude Code에 연결하는 프로토콜입니다.
-  - 데이터베이스, API, 파일 시스템 등 다양한 소스에 접근할 수 있게 해줍니다.
+- [ ] **Be Specific**
+  - Bad: "Build a login feature"
+  - Good: "Create a login form React component that accepts email and password with validation."
 
-- [ ] **MCP 서버 설정하기**
-  - `.claude/settings.json`에서 MCP 서버를 구성합니다.
-  - 예: PostgreSQL, Slack, Jira 등과 연동할 수 있습니다.
+- [ ] **Provide Context**
+  - Mentioning related files or code first leads to more accurate results.
+  - Example: "Refer to src/auth/login.ts and create a signup feature."
 
-- [ ] **커스텀 MCP 서버 만들기**
-  - 팀에 맞는 전용 MCP 서버를 개발하여 Claude의 기능을 확장합니다.
-  - 내부 API, 사내 도구 등과 연결할 수 있습니다.
+- [ ] **Work in Steps**
+  - Break large tasks into smaller steps instead of requesting everything at once.
+  - Review each step before proceeding to the next.
 
-### 3.3 Hooks 시스템
+### 2.3 Using Plan Mode
 
-- [ ] **Hooks 개념 이해하기**
-  - Claude의 특정 이벤트(파일 저장, 명령어 실행 등)에 반응하는 셸 스크립트입니다.
-  - 코드 포매팅, 린트 실행 등을 자동화할 수 있습니다.
+- [ ] **Understand Plan Mode**
+  - A mode where Claude creates a plan before performing complex tasks.
+  - It drafts a plan instead of modifying code directly.
 
-- [ ] **PreToolUse Hook 설정하기**
-  - Claude가 도구를 사용하기 전에 실행되는 훅입니다.
-  - 특정 작업을 자동으로 차단하거나 조건을 검증할 수 있습니다.
+- [ ] **Design Features with Plan Mode**
+  - For large feature additions, ask "Plan this out first."
+  - Review the plan and approve before Claude executes.
 
-- [ ] **PostToolUse Hook 설정하기**
-  - Claude가 도구를 사용한 후에 실행되는 훅입니다.
-  - 파일 수정 후 자동 포매팅, 린트 체크 등에 활용합니다.
+- [ ] **Request Plan Revisions**
+  - If the plan doesn't look right, ask for changes.
+  - Example: "Use SQLite instead of PostgreSQL."
 
-- [ ] **Notification Hook 설정하기**
-  - 장시간 작업 완료 시 알림을 보내는 훅을 설정합니다.
-  - 예: 데스크톱 알림, 사운드 재생 등
+### 2.4 Multi-File Operations
 
-### 3.4 비대화형(Headless) 모드
+- [ ] **Edit Multiple Files at Once**
+  - Request batch changes like "Remove all console.log statements from every component."
+  - Claude finds and edits each relevant file.
 
-- [ ] **CLI에서 단일 명령어 실행하기**
-  - `claude -p "이 프로젝트의 TODO를 찾아줘"` 형태로 단발성 질문이 가능합니다.
-  - 스크립트나 자동화 파이프라인에서 활용합니다.
+- [ ] **Request Refactoring**
+  - Ask "Split this module into multiple files."
+  - Import paths are automatically updated.
 
-- [ ] **파이프라인 입력 활용하기**
-  - `cat error.log | claude -p "이 에러 분석해줘"` 처럼 파이프로 입력을 전달합니다.
-  - 로그 분석, 코드 리뷰 자동화 등에 사용합니다.
+- [ ] **Explore Project Structure**
+  - Ask "Explain the project folder structure" to quickly understand a new project.
+  - Very useful when onboarding to a new codebase.
 
-- [ ] **CI/CD 파이프라인에 통합하기**
-  - GitHub Actions, Jenkins 등에서 Claude Code를 실행합니다.
-  - PR 자동 리뷰, 코드 품질 검사, 문서 생성 등을 자동화합니다.
+### 2.5 Testing and Debugging
 
-### 3.5 멀티 에이전트 워크플로우
+- [ ] **Request Test Code Generation**
+  - Ask "Write unit tests for this function" to auto-generate tests.
+  - Tests are written in a consistent style matching existing patterns.
 
-- [ ] **병렬 에이전트 활용 이해하기**
-  - Claude Code는 복잡한 작업을 여러 서브 에이전트에 분배하여 병렬 처리합니다.
-  - 탐색, 계획, 실행을 동시에 진행하여 속도를 높입니다.
+- [ ] **Run and Fix Tests Iteratively**
+  - Learn the cycle: "Run the tests" then on failure "Fix the failing tests."
+  - Claude analyzes error messages and fixes the code.
 
-- [ ] **Worktree 기능 활용하기**
-  - Git worktree를 사용하여 독립된 작업 공간에서 에이전트가 작업합니다.
-  - 메인 코드에 영향 없이 실험적 변경을 시도할 수 있습니다.
+- [ ] **Learn the Debugging Workflow**
+  - Share error logs and start with "Analyze the root cause."
+  - Claude traces through related code to find the root issue.
 
-- [ ] **대규모 리팩토링 전략 수립하기**
-  - 수십 개 파일에 걸친 대규모 변경을 계획하고 실행합니다.
-  - Plan Mode → 단계별 실행 → 테스트 검증의 반복 사이클을 활용합니다.
+### 2.6 Advanced Git Integration
 
-### 3.6 성능 최적화
+- [ ] **Create and Switch Branches**
+  - Use natural language: "Create and switch to a feature/login branch."
 
-- [ ] **컨텍스트 윈도우 관리하기**
-  - 대화가 길어지면 `/clear`로 초기화하여 성능을 유지합니다.
-  - 필요한 컨텍스트만 제공하여 효율을 높입니다.
+- [ ] **Create a Pull Request**
+  - Ask "Create a PR" and Claude will auto-generate the title and description.
+  - Requires GitHub CLI (gh) to be installed.
 
-- [ ] **CLAUDE.md 최적화하기**
-  - 불필요한 정보를 제거하고, 핵심 지침만 간결하게 유지합니다.
-  - 너무 길면 오히려 혼란을 줄 수 있습니다 (200줄 이내 권장).
-
-- [ ] **모델 선택 전략 이해하기**
-  - 간단한 작업은 Haiku(빠르고 저렴), 복잡한 작업은 Opus(강력)를 사용합니다.
-  - `/model` 명령어로 모델을 전환할 수 있습니다.
-
-### 3.7 보안과 권한 관리
-
-- [ ] **권한 모드 설정하기**
-  - 자동 허용할 도구와 매번 확인할 도구를 설정합니다.
-  - `.claude/settings.json`에서 세밀하게 제어할 수 있습니다.
-
-- [ ] **민감 파일 보호 설정하기**
-  - `.env`, 인증 키 등 민감한 파일이 실수로 수정되지 않도록 보호합니다.
-  - `.gitignore`와 함께 활용합니다.
-
-- [ ] **팀 보안 정책 수립하기**
-  - 팀원들이 Claude Code를 안전하게 사용할 수 있는 가이드라인을 만듭니다.
-  - 어떤 작업에 자동 승인을 허용할지 기준을 정합니다.
-
-### 3.8 팀 협업 워크플로우
-
-- [ ] **팀 CLAUDE.md 표준 수립하기**
-  - 프로젝트별로 일관된 CLAUDE.md 구조와 내용을 정의합니다.
-  - 신규 팀원 온보딩 시 프로젝트 이해 시간을 크게 단축합니다.
-
-- [ ] **코드 리뷰 자동화 구축하기**
-  - PR이 생성되면 자동으로 Claude가 리뷰하는 워크플로우를 설정합니다.
-  - 코딩 표준 준수 여부, 잠재적 버그, 성능 이슈 등을 검출합니다.
-
-- [ ] **문서화 자동화 구축하기**
-  - 코드 변경 시 관련 문서를 자동으로 업데이트하는 프로세스를 구축합니다.
-  - API 문서, 변경 이력, 아키텍처 문서 등을 최신 상태로 유지합니다.
+- [ ] **Request a PR Review**
+  - You can ask Claude to review someone else's pull request.
+  - "Review the changes in this PR."
 
 ---
 
-## 학습 팁
+## Level 3: Advanced
 
-1. **매일 조금씩 사용하세요** — 한 번에 모든 기능을 익히려 하지 말고, 매일 한두 가지씩 시도하세요.
-2. **실제 프로젝트에 적용하세요** — 연습용 프로젝트보다 실제 업무에 적용할 때 가장 빠르게 배웁니다.
-3. **실패를 두려워하지 마세요** — Git이 있으므로 언제든 되돌릴 수 있습니다. 자유롭게 실험하세요.
-4. **프롬프트를 기록하세요** — 잘 작동한 프롬프트를 모아두면 나만의 노하우가 됩니다.
-5. **커뮤니티를 활용하세요** — GitHub Issues, 포럼 등에서 다른 사용자의 활용법을 참고하세요.
+> Master advanced features of Claude Code and maximize team productivity.
+
+### 3.1 Custom Slash Commands
+
+- [ ] **Create Project-Specific Custom Commands**
+  - Create markdown files in the `.claude/commands/` folder.
+  - Example: `.claude/commands/deploy.md` can be run as `/deploy`.
+
+- [ ] **Set Up Team-Shared Commands**
+  - Include shared commands in Git so all team members can use them.
+  - Standardize repetitive tasks like code review, deployment, and testing.
+
+- [ ] **Use Variables ($ARGUMENTS) in Commands**
+  - Use `$ARGUMENTS` in command templates to pass arguments at runtime.
+  - Example: `/review $ARGUMENTS` becomes `/review src/auth/login.ts`
+
+### 3.2 MCP Server Integration
+
+- [ ] **Understand MCP (Model Context Protocol)**
+  - A protocol that connects external tools and data sources to Claude Code.
+  - Access databases, APIs, file systems, and more.
+
+- [ ] **Configure an MCP Server**
+  - Set it up in `.claude/settings.json`.
+  - Integrate with PostgreSQL, Slack, Jira, and more.
+
+- [ ] **Build a Custom MCP Server**
+  - Develop a dedicated MCP server tailored to your team to extend Claude's capabilities.
+  - Connect internal APIs and in-house tools.
+
+### 3.3 Hooks System
+
+- [ ] **Understand Hooks**
+  - Shell scripts that respond to specific Claude events (file saves, command execution, etc.).
+  - Automate code formatting, linting, and more.
+
+- [ ] **Set Up PreToolUse Hooks**
+  - Hooks that run before Claude uses a tool.
+  - Automatically block certain actions or validate conditions.
+
+- [ ] **Set Up PostToolUse Hooks**
+  - Hooks that run after Claude uses a tool.
+  - Use for auto-formatting, lint checks after file edits, etc.
+
+- [ ] **Set Up Notification Hooks**
+  - Send notifications when long-running tasks complete.
+  - Examples: desktop notifications, sound alerts.
+
+### 3.4 Headless Mode
+
+- [ ] **Run Single Commands from the CLI**
+  - Use `claude -p "Find all TODOs in this project"` for one-off queries.
+  - Great for scripts and automation pipelines.
+
+- [ ] **Use Pipeline Input**
+  - Pipe input like `cat error.log | claude -p "Analyze this error"`.
+  - Use for log analysis, automated code review, and more.
+
+- [ ] **Integrate into CI/CD Pipelines**
+  - Run Claude Code in GitHub Actions, Jenkins, etc.
+  - Automate PR reviews, code quality checks, and documentation generation.
+
+### 3.5 Multi-Agent Workflows
+
+- [ ] **Understand Parallel Agents**
+  - Claude Code distributes complex tasks across multiple sub-agents for parallel processing.
+  - Exploration, planning, and execution happen simultaneously for faster results.
+
+- [ ] **Use the Worktree Feature**
+  - Use Git worktrees so agents work in isolated workspaces.
+  - Experiment without affecting the main codebase.
+
+- [ ] **Plan Large-Scale Refactoring**
+  - Plan and execute changes spanning dozens of files.
+  - Use the iterative cycle: Plan Mode, step-by-step execution, and test verification.
+
+### 3.6 Performance Optimization
+
+- [ ] **Manage the Context Window**
+  - Use `/clear` when conversations get long to maintain performance.
+  - Provide only the necessary context for better efficiency.
+
+- [ ] **Optimize CLAUDE.md**
+  - Remove unnecessary information and keep only essential instructions.
+  - Too much content can cause confusion (recommended under 200 lines).
+
+- [ ] **Understand Model Selection Strategy**
+  - Use Haiku for simple tasks (fast and affordable), Opus for complex ones (powerful).
+  - Switch models with the `/model` command.
+
+### 3.7 Security and Permissions
+
+- [ ] **Configure Permission Modes**
+  - Set which tools are auto-allowed and which require confirmation.
+  - Fine-tune controls in `.claude/settings.json`.
+
+- [ ] **Protect Sensitive Files**
+  - Prevent accidental modification of `.env` files, auth keys, and other sensitive data.
+  - Use in combination with `.gitignore`.
+
+- [ ] **Establish Team Security Policies**
+  - Create guidelines for safe Claude Code usage across the team.
+  - Define standards for which actions can be auto-approved.
+
+### 3.8 Team Collaboration Workflows
+
+- [ ] **Standardize Team CLAUDE.md**
+  - Define a consistent CLAUDE.md structure and content for each project.
+  - Significantly reduces onboarding time for new team members.
+
+- [ ] **Build Automated Code Review**
+  - Set up a workflow where Claude automatically reviews PRs when they are created.
+  - Detect coding standard violations, potential bugs, and performance issues.
+
+- [ ] **Build Automated Documentation**
+  - Create a process that automatically updates related documentation when code changes.
+  - Keep API docs, changelogs, and architecture docs up to date.
 
 ---
 
-## 참고 자료
+## Study Tips
 
-- [Claude Code 공식 문서](https://docs.anthropic.com/en/docs/claude-code)
+1. **Practice a little every day** -- Don't try to learn everything at once; try one or two new things each day.
+2. **Apply it to real projects** -- You learn fastest when using it on actual work, not toy projects.
+3. **Don't be afraid to fail** -- Git has your back, so you can always roll back. Experiment freely.
+4. **Keep a log of good prompts** -- They become your personal playbook.
+5. **Leverage the community** -- Check GitHub Issues, forums, and other users' tips for inspiration.
+
+---
+
+## Resources
+
+- [Claude Code Official Docs](https://docs.anthropic.com/en/docs/claude-code)
 - [Claude Code GitHub](https://github.com/anthropics/claude-code)
-- [Anthropic 공식 블로그](https://www.anthropic.com/blog)
+- [Anthropic Official Blog](https://www.anthropic.com/blog)

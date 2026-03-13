@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AKDS Claude Code 스터디 가이드</title>
+  <title>AKDS Claude Code Study Guide</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -27,7 +27,7 @@
     }
 
     body {
-      font-family: 'Noto Sans KR', sans-serif;
+      font-family: 'Inter', sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.7;
@@ -337,7 +337,7 @@
     }
 
     .tips li::before {
-      content: '→';
+      content: '\2192';
       position: absolute;
       left: 0;
       color: var(--accent);
@@ -416,11 +416,11 @@
 
 <div class="header">
   <div class="header-inner">
-    <h1><span>Claude Code</span> 스터디 가이드</h1>
+    <h1><span>Claude Code</span> Study Guide</h1>
     <div class="progress-bar-container">
       <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
       <span class="progress-text" id="progressText">0 / 54</span>
-      <button class="reset-btn" onclick="resetProgress()">초기화</button>
+      <button class="reset-btn" onclick="resetProgress()">Reset</button>
     </div>
   </div>
 </div>
@@ -428,21 +428,21 @@
 <div class="community-banner">
   <div class="community-banner-inner">
     <div class="community-name">Atlanta Korean Data Science Community</div>
-    <div class="community-desc">아틀란타 한인 데이터 사이언스 커뮤니티(AKDS) 회원들을 위한 Claude Code 학습 가이드입니다.<br>함께 배우고, 함께 성장합시다!</div>
+    <div class="community-desc">A Claude Code learning guide for members of the Atlanta Korean Data Science Community (AKDS).<br>Learn together, grow together!</div>
   </div>
 </div>
 
 <div class="tabs" id="tabs">
   <div class="tab active" data-level="beginner">
-    초보자
+    Beginner
     <span class="tab-count" id="countBeginner">0/15</span>
   </div>
   <div class="tab" data-level="intermediate">
-    중급자
+    Intermediate
     <span class="tab-count" id="countIntermediate">0/17</span>
   </div>
   <div class="tab" data-level="advanced">
-    숙련자
+    Advanced
     <span class="tab-count" id="countAdvanced">0/22</span>
   </div>
 </div>
@@ -452,140 +452,140 @@
   <div class="level-panel active" id="panel-beginner">
     <div class="level-header beginner">
       <div class="level-badge">Beginner</div>
-      <h2>1단계: 초보자</h2>
-      <p>Claude Code를 처음 접하는 분들을 위한 기초 과정입니다.</p>
+      <h2>Level 1: Beginner</h2>
+      <p>A foundational course for those new to Claude Code.</p>
     </div>
 
     <div class="section">
-      <div class="section-title">1.1 환경 설정</div>
+      <div class="section-title">1.1 Environment Setup</div>
       <div class="checklist">
         <div class="check-item" data-id="b1">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Node.js 설치하기</div>
-            <div class="check-desc">Claude Code는 Node.js 18 이상이 필요합니다. <a href="https://nodejs.org" target="_blank" style="color:var(--accent)">nodejs.org</a>에서 LTS 버전을 설치하세요. 설치 확인: <code>node --version</code></div>
+            <div class="check-title">Install Node.js</div>
+            <div class="check-desc">Claude Code requires Node.js 18 or higher. Install the LTS version from <a href="https://nodejs.org" target="_blank" style="color:var(--accent)">nodejs.org</a>. Verify installation: <code>node --version</code></div>
           </div>
         </div>
         <div class="check-item" data-id="b2">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Claude Code 설치하기</div>
-            <div class="check-desc">터미널에서 <code>npm install -g @anthropic-ai/claude-code</code> 명령어를 실행합니다. 설치 확인: <code>claude --version</code></div>
+            <div class="check-title">Install Claude Code</div>
+            <div class="check-desc">Run <code>npm install -g @anthropic-ai/claude-code</code> in your terminal. Verify installation: <code>claude --version</code></div>
           </div>
         </div>
         <div class="check-item" data-id="b3">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">API 키 또는 구독 인증 설정하기</div>
-            <div class="check-desc">첫 실행 시 로그인 또는 API 키 입력이 필요합니다. <code>claude</code> 명령어를 실행하면 인증 과정이 안내됩니다.</div>
+            <div class="check-title">Set Up API Key or Subscription Auth</div>
+            <div class="check-desc">You will need to log in or enter an API key on first run. Run <code>claude</code> and follow the authentication prompts.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">1.2 기본 명령어 익히기</div>
+      <div class="section-title">1.2 Learn Basic Commands</div>
       <div class="checklist">
         <div class="check-item" data-id="b4">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Claude Code 시작하기</div>
-            <div class="check-desc">프로젝트 폴더로 이동한 뒤 <code>claude</code> 명령어를 입력하면 대화형 세션이 시작됩니다.</div>
+            <div class="check-title">Launch Claude Code</div>
+            <div class="check-desc">Navigate to your project folder and type <code>claude</code> to start an interactive session.</div>
           </div>
         </div>
         <div class="check-item" data-id="b5">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">/help 명령어 사용해보기</div>
-            <div class="check-desc">사용 가능한 슬래시 명령어 목록과 도움말을 확인할 수 있습니다.</div>
+            <div class="check-title">Try the /help Command</div>
+            <div class="check-desc">View the list of available slash commands and help information.</div>
           </div>
         </div>
         <div class="check-item" data-id="b6">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">/clear 명령어 사용해보기</div>
-            <div class="check-desc">현재 대화 컨텍스트를 초기화합니다. 새로운 주제로 대화할 때 유용합니다.</div>
+            <div class="check-title">Try the /clear Command</div>
+            <div class="check-desc">Resets the current conversation context. Useful when switching to a new topic.</div>
           </div>
         </div>
         <div class="check-item" data-id="b7">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Ctrl+C로 작업 중단하기</div>
-            <div class="check-desc">Claude가 작업 중일 때 Ctrl+C를 누르면 현재 작업을 중단할 수 있습니다.</div>
+            <div class="check-title">Interrupt with Ctrl+C</div>
+            <div class="check-desc">Press Ctrl+C while Claude is working to stop the current task.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">1.3 파일 다루기 기초</div>
+      <div class="section-title">1.3 File Basics</div>
       <div class="checklist">
         <div class="check-item" data-id="b8">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">파일 읽기 요청하기</div>
-            <div class="check-desc">"이 파일 읽어줘", "package.json 내용 보여줘" 같은 자연어로 요청합니다.</div>
+            <div class="check-title">Request File Reading</div>
+            <div class="check-desc">Use natural language like "Read this file" or "Show me the contents of package.json".</div>
           </div>
         </div>
         <div class="check-item" data-id="b9">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">파일 생성 요청하기</div>
-            <div class="check-desc">"index.html 파일 만들어줘"처럼 요청하면 새 파일을 생성합니다.</div>
+            <div class="check-title">Request File Creation</div>
+            <div class="check-desc">Ask "Create an index.html file" and Claude will generate a new file for you.</div>
           </div>
         </div>
         <div class="check-item" data-id="b10">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">파일 수정 요청하기</div>
-            <div class="check-desc">"이 함수의 이름을 바꿔줘", "버그 수정해줘" 등으로 요청합니다. 변경 사항을 diff 형태로 보여줍니다.</div>
+            <div class="check-title">Request File Edits</div>
+            <div class="check-desc">Ask "Rename this function" or "Fix this bug". Changes are shown in diff format.</div>
           </div>
         </div>
         <div class="check-item" data-id="b11">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">권한(Permission) 시스템 이해하기</div>
-            <div class="check-desc">Claude가 파일을 수정하거나 명령어를 실행할 때 사용자에게 승인을 요청합니다. 처음에는 하나씩 확인하며 진행하세요.</div>
+            <div class="check-title">Understand the Permission System</div>
+            <div class="check-desc">Claude asks for approval before modifying files or running commands. Start by reviewing each action individually.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">1.4 Git 기본 연동</div>
+      <div class="section-title">1.4 Basic Git Integration</div>
       <div class="checklist">
         <div class="check-item" data-id="b12">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Git 상태 확인 요청하기</div>
-            <div class="check-desc">"git 상태 확인해줘"라고 요청하면 현재 변경 사항을 알려줍니다.</div>
+            <div class="check-title">Check Git Status</div>
+            <div class="check-desc">Ask "Check the git status" and Claude will show you the current changes.</div>
           </div>
         </div>
         <div class="check-item" data-id="b13">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">커밋 요청하기</div>
-            <div class="check-desc">"변경사항 커밋해줘"라고 요청하거나 <code>/commit</code> 슬래시 명령어를 사용합니다.</div>
+            <div class="check-title">Request a Commit</div>
+            <div class="check-desc">Ask "Commit the changes" or use the <code>/commit</code> slash command.</div>
           </div>
         </div>
         <div class="check-item" data-id="b14">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Git diff 이해하기</div>
-            <div class="check-desc"><code>+</code>는 추가된 줄, <code>-</code>는 삭제된 줄을 의미합니다.</div>
+            <div class="check-title">Understand Git Diff</div>
+            <div class="check-desc"><code>+</code> indicates added lines, <code>-</code> indicates removed lines.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">1.5 간단한 프로젝트 실습</div>
+      <div class="section-title">1.5 Simple Project Practice</div>
       <div class="checklist">
         <div class="check-item" data-id="b15">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">코드 설명 및 에러 해결 요청하기</div>
-            <div class="check-desc">기존 코드를 보여주고 "설명해줘"라고 요청하거나, 에러 메시지를 붙여넣고 "해결해줘"라고 요청합니다.</div>
+            <div class="check-title">Request Code Explanations and Error Fixes</div>
+            <div class="check-desc">Share existing code and ask "Explain this", or paste an error message and ask "Fix this error".</div>
           </div>
         </div>
       </div>
@@ -596,153 +596,153 @@
   <div class="level-panel" id="panel-intermediate">
     <div class="level-header intermediate">
       <div class="level-badge">Intermediate</div>
-      <h2>2단계: 중급자</h2>
-      <p>기본 사용법을 익힌 분들이 생산성을 높이는 과정입니다.</p>
+      <h2>Level 2: Intermediate</h2>
+      <p>For those who have learned the basics and want to boost productivity.</p>
     </div>
 
     <div class="section">
-      <div class="section-title">2.1 CLAUDE.md 활용하기</div>
+      <div class="section-title">2.1 Using CLAUDE.md</div>
       <div class="checklist">
         <div class="check-item" data-id="m1">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">CLAUDE.md 파일의 역할 이해하기</div>
-            <div class="check-desc">프로젝트 루트에 위치하는 설정 파일로, Claude에게 프로젝트 맥락(기술 스택, 코딩 컨벤션, 구조)을 제공합니다.</div>
+            <div class="check-title">Understand the Role of CLAUDE.md</div>
+            <div class="check-desc">A configuration file at the project root that provides Claude with project context (tech stack, coding conventions, structure).</div>
           </div>
         </div>
         <div class="check-item" data-id="m2">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">프로젝트에 맞는 CLAUDE.md 작성하기</div>
-            <div class="check-desc">사용 중인 프레임워크, 패키지 매니저, 테스트 도구 등을 명시합니다.</div>
+            <div class="check-title">Write a CLAUDE.md for Your Project</div>
+            <div class="check-desc">Specify your framework, package manager, testing tools, and other project details.</div>
           </div>
         </div>
         <div class="check-item" data-id="m3">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">코딩 컨벤션 지정하기</div>
-            <div class="check-desc">네이밍 규칙, 들여쓰기 스타일, import 순서 등을 CLAUDE.md에 기록하면 Claude가 이 규칙을 따릅니다.</div>
+            <div class="check-title">Define Coding Conventions</div>
+            <div class="check-desc">Record naming rules, indentation style, import order, etc. in CLAUDE.md. Claude will follow these rules when generating code.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">2.2 효율적인 프롬프트 작성</div>
+      <div class="section-title">2.2 Writing Effective Prompts</div>
       <div class="checklist">
         <div class="check-item" data-id="m4">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">구체적으로 요청하기</div>
-            <div class="check-desc">나쁜 예: "로그인 기능 만들어줘" → 좋은 예: "이메일과 비밀번호를 입력받는 로그인 폼을 React 컴포넌트로 만들어줘"</div>
+            <div class="check-title">Be Specific</div>
+            <div class="check-desc">Bad: "Build a login feature" / Good: "Create a login form React component that accepts email and password inputs"</div>
           </div>
         </div>
         <div class="check-item" data-id="m5">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">컨텍스트 제공하기</div>
-            <div class="check-desc">관련 파일이나 코드를 먼저 언급하면 더 정확한 결과를 얻을 수 있습니다.</div>
+            <div class="check-title">Provide Context</div>
+            <div class="check-desc">Mentioning related files or code first leads to more accurate results.</div>
           </div>
         </div>
         <div class="check-item" data-id="m6">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">단계적으로 요청하기</div>
-            <div class="check-desc">큰 작업을 한 번에 요청하기보다 작은 단계로 나누어 요청하고, 각 단계의 결과를 확인 후 진행합니다.</div>
+            <div class="check-title">Work in Steps</div>
+            <div class="check-desc">Break large tasks into smaller steps instead of requesting everything at once. Review each step before proceeding.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">2.3 Plan Mode 활용하기</div>
+      <div class="section-title">2.3 Using Plan Mode</div>
       <div class="checklist">
         <div class="check-item" data-id="m7">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Plan Mode 개념 이해하기</div>
-            <div class="check-desc">복잡한 작업 수행 전 Claude가 먼저 계획을 세우는 모드입니다. 코드를 바로 수정하지 않고 계획서를 작성합니다.</div>
+            <div class="check-title">Understand Plan Mode</div>
+            <div class="check-desc">A mode where Claude creates a plan before performing complex tasks. It drafts the plan instead of modifying code directly.</div>
           </div>
         </div>
         <div class="check-item" data-id="m8">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Plan Mode로 기능 설계 및 수정하기</div>
-            <div class="check-desc">대규모 기능 추가 시 "먼저 계획을 세워줘"라고 요청합니다. 계획 검토 후 방향 수정도 가능합니다.</div>
+            <div class="check-title">Design and Revise Features with Plan Mode</div>
+            <div class="check-desc">For large feature additions, ask "Plan this out first." You can review the plan and adjust direction before execution.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">2.4 멀티 파일 작업</div>
+      <div class="section-title">2.4 Multi-File Operations</div>
       <div class="checklist">
         <div class="check-item" data-id="m9">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">여러 파일 동시에 수정하기</div>
-            <div class="check-desc">"모든 컴포넌트에서 console.log를 제거해줘" 같은 일괄 수정을 요청할 수 있습니다.</div>
+            <div class="check-title">Edit Multiple Files at Once</div>
+            <div class="check-desc">Request batch changes like "Remove all console.log statements from every component."</div>
           </div>
         </div>
         <div class="check-item" data-id="m10">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">리팩토링 및 프로젝트 구조 파악하기</div>
-            <div class="check-desc">"이 모듈을 여러 파일로 분리해줘", "프로젝트 폴더 구조를 설명해줘" 등으로 요청합니다.</div>
+            <div class="check-title">Refactor and Explore Project Structure</div>
+            <div class="check-desc">Ask "Split this module into multiple files" or "Explain the project folder structure."</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">2.5 테스트와 디버깅</div>
+      <div class="section-title">2.5 Testing and Debugging</div>
       <div class="checklist">
         <div class="check-item" data-id="m11">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">테스트 코드 생성 요청하기</div>
-            <div class="check-desc">"이 함수에 대한 유닛 테스트 작성해줘"로 테스트를 자동 생성합니다.</div>
+            <div class="check-title">Request Test Code Generation</div>
+            <div class="check-desc">Ask "Write unit tests for this function" to auto-generate tests.</div>
           </div>
         </div>
         <div class="check-item" data-id="m12">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">테스트 실행 및 수정 반복하기</div>
-            <div class="check-desc">"테스트 실행해줘" → 실패 시 "실패한 테스트 수정해줘"의 반복 흐름을 익힙니다.</div>
+            <div class="check-title">Run and Fix Tests Iteratively</div>
+            <div class="check-desc">Learn the cycle: "Run the tests" then on failure "Fix the failing tests."</div>
           </div>
         </div>
         <div class="check-item" data-id="m13">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">디버깅 워크플로우 익히기</div>
-            <div class="check-desc">에러 로그를 공유하고 "원인을 분석해줘"로 시작하면 Claude가 근본 원인을 찾아냅니다.</div>
+            <div class="check-title">Learn the Debugging Workflow</div>
+            <div class="check-desc">Share error logs and start with "Analyze the root cause." Claude will trace through related code to find the issue.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">2.6 Git 고급 연동</div>
+      <div class="section-title">2.6 Advanced Git Integration</div>
       <div class="checklist">
         <div class="check-item" data-id="m14">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">브랜치 생성 및 전환 요청하기</div>
-            <div class="check-desc">"feature/login 브랜치 만들고 전환해줘"처럼 자연어로 Git 작업을 수행합니다.</div>
+            <div class="check-title">Create and Switch Branches</div>
+            <div class="check-desc">Use natural language like "Create and switch to a feature/login branch."</div>
           </div>
         </div>
         <div class="check-item" data-id="m15">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">PR(Pull Request) 생성하기</div>
-            <div class="check-desc">"PR 만들어줘"라고 요청하면 제목과 설명을 자동 작성합니다. GitHub CLI(<code>gh</code>)가 필요합니다.</div>
+            <div class="check-title">Create a Pull Request</div>
+            <div class="check-desc">Ask "Create a PR" and Claude will auto-generate the title and description. Requires GitHub CLI (<code>gh</code>).</div>
           </div>
         </div>
         <div class="check-item" data-id="m16">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">PR 리뷰 요청하기</div>
-            <div class="check-desc">다른 사람의 PR을 Claude에게 리뷰하도록 요청할 수 있습니다.</div>
+            <div class="check-title">Request a PR Review</div>
+            <div class="check-desc">You can ask Claude to review someone else's pull request.</div>
           </div>
         </div>
       </div>
@@ -753,207 +753,207 @@
   <div class="level-panel" id="panel-advanced">
     <div class="level-header advanced">
       <div class="level-badge">Advanced</div>
-      <h2>3단계: 숙련자</h2>
-      <p>Claude Code의 고급 기능을 마스터하고 팀 생산성을 극대화하는 과정입니다.</p>
+      <h2>Level 3: Advanced</h2>
+      <p>Master advanced features of Claude Code and maximize team productivity.</p>
     </div>
 
     <div class="section">
-      <div class="section-title">3.1 커스텀 슬래시 명령어</div>
+      <div class="section-title">3.1 Custom Slash Commands</div>
       <div class="checklist">
         <div class="check-item" data-id="a1">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">프로젝트별 커스텀 명령어 만들기</div>
-            <div class="check-desc"><code>.claude/commands/</code> 폴더에 마크다운 파일을 생성합니다. 예: <code>.claude/commands/deploy.md</code> → <code>/deploy</code>로 실행</div>
+            <div class="check-title">Create Project-Specific Custom Commands</div>
+            <div class="check-desc">Create markdown files in the <code>.claude/commands/</code> folder. E.g., <code>.claude/commands/deploy.md</code> runs as <code>/deploy</code></div>
           </div>
         </div>
         <div class="check-item" data-id="a2">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">팀 공유 명령어 설정하기</div>
-            <div class="check-desc">팀원들이 공통으로 사용할 명령어를 Git에 포함시켜 공유합니다.</div>
+            <div class="check-title">Set Up Team-Shared Commands</div>
+            <div class="check-desc">Include shared commands in Git so all team members can use them.</div>
           </div>
         </div>
         <div class="check-item" data-id="a3">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">명령어에 변수($ARGUMENTS) 활용하기</div>
-            <div class="check-desc">명령어 템플릿에 <code>$ARGUMENTS</code>를 사용하면 실행 시 인자를 전달할 수 있습니다.</div>
+            <div class="check-title">Use Variables ($ARGUMENTS) in Commands</div>
+            <div class="check-desc">Use <code>$ARGUMENTS</code> in command templates to pass arguments at runtime.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.2 MCP 서버 연동</div>
+      <div class="section-title">3.2 MCP Server Integration</div>
       <div class="checklist">
         <div class="check-item" data-id="a4">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">MCP(Model Context Protocol) 개념 이해하기</div>
-            <div class="check-desc">외부 도구와 데이터 소스를 Claude Code에 연결하는 프로토콜입니다.</div>
+            <div class="check-title">Understand MCP (Model Context Protocol)</div>
+            <div class="check-desc">A protocol that connects external tools and data sources to Claude Code.</div>
           </div>
         </div>
         <div class="check-item" data-id="a5">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">MCP 서버 설정하기</div>
-            <div class="check-desc"><code>.claude/settings.json</code>에서 구성합니다. PostgreSQL, Slack, Jira 등과 연동 가능합니다.</div>
+            <div class="check-title">Configure an MCP Server</div>
+            <div class="check-desc">Set it up in <code>.claude/settings.json</code>. You can integrate with PostgreSQL, Slack, Jira, and more.</div>
           </div>
         </div>
         <div class="check-item" data-id="a6">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">커스텀 MCP 서버 만들기</div>
-            <div class="check-desc">팀에 맞는 전용 MCP 서버를 개발하여 Claude의 기능을 확장합니다.</div>
+            <div class="check-title">Build a Custom MCP Server</div>
+            <div class="check-desc">Develop a dedicated MCP server tailored to your team to extend Claude's capabilities.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.3 Hooks 시스템</div>
+      <div class="section-title">3.3 Hooks System</div>
       <div class="checklist">
         <div class="check-item" data-id="a7">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Hooks 개념 이해하기</div>
-            <div class="check-desc">Claude의 특정 이벤트에 반응하는 셸 스크립트입니다. 코드 포매팅, 린트 실행 등을 자동화합니다.</div>
+            <div class="check-title">Understand Hooks</div>
+            <div class="check-desc">Shell scripts that respond to specific Claude events. Automate code formatting, linting, and more.</div>
           </div>
         </div>
         <div class="check-item" data-id="a8">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">PreToolUse / PostToolUse Hook 설정하기</div>
-            <div class="check-desc">도구 사용 전/후 실행되는 훅입니다. 작업 차단, 자동 포매팅, 린트 체크 등에 활용합니다.</div>
+            <div class="check-title">Set Up PreToolUse / PostToolUse Hooks</div>
+            <div class="check-desc">Hooks that run before/after tool usage. Use them for blocking actions, auto-formatting, lint checks, etc.</div>
           </div>
         </div>
         <div class="check-item" data-id="a9">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Notification Hook 설정하기</div>
-            <div class="check-desc">장시간 작업 완료 시 데스크톱 알림, 사운드 재생 등의 알림을 보냅니다.</div>
+            <div class="check-title">Set Up Notification Hooks</div>
+            <div class="check-desc">Send desktop notifications, play sounds, etc. when long-running tasks complete.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.4 비대화형(Headless) 모드</div>
+      <div class="section-title">3.4 Headless Mode</div>
       <div class="checklist">
         <div class="check-item" data-id="a10">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">CLI에서 단일 명령어 실행하기</div>
-            <div class="check-desc"><code>claude -p "질문"</code> 형태로 단발성 질문이 가능합니다. 스크립트나 자동화에서 활용합니다.</div>
+            <div class="check-title">Run Single Commands from the CLI</div>
+            <div class="check-desc">Use <code>claude -p "your question"</code> for one-off queries. Great for scripts and automation.</div>
           </div>
         </div>
         <div class="check-item" data-id="a11">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">파이프라인 입력 활용하기</div>
-            <div class="check-desc"><code>cat error.log | claude -p "이 에러 분석해줘"</code> 처럼 파이프로 입력을 전달합니다.</div>
+            <div class="check-title">Use Pipeline Input</div>
+            <div class="check-desc">Pipe input like <code>cat error.log | claude -p "Analyze this error"</code>.</div>
           </div>
         </div>
         <div class="check-item" data-id="a12">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">CI/CD 파이프라인에 통합하기</div>
-            <div class="check-desc">GitHub Actions 등에서 Claude Code를 실행하여 PR 자동 리뷰, 코드 품질 검사를 자동화합니다.</div>
+            <div class="check-title">Integrate into CI/CD Pipelines</div>
+            <div class="check-desc">Run Claude Code in GitHub Actions and other CI tools to automate PR reviews and code quality checks.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.5 멀티 에이전트 워크플로우</div>
+      <div class="section-title">3.5 Multi-Agent Workflows</div>
       <div class="checklist">
         <div class="check-item" data-id="a13">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">병렬 에이전트 활용 이해하기</div>
-            <div class="check-desc">복잡한 작업을 여러 서브 에이전트에 분배하여 병렬 처리하고 속도를 높입니다.</div>
+            <div class="check-title">Understand Parallel Agents</div>
+            <div class="check-desc">Distribute complex tasks across multiple sub-agents for parallel processing and faster results.</div>
           </div>
         </div>
         <div class="check-item" data-id="a14">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">Worktree 기능 활용하기</div>
-            <div class="check-desc">Git worktree를 사용하여 독립된 작업 공간에서 메인 코드에 영향 없이 실험합니다.</div>
+            <div class="check-title">Use the Worktree Feature</div>
+            <div class="check-desc">Use Git worktrees to experiment in isolated workspaces without affecting the main codebase.</div>
           </div>
         </div>
         <div class="check-item" data-id="a15">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">대규모 리팩토링 전략 수립하기</div>
-            <div class="check-desc">Plan Mode → 단계별 실행 → 테스트 검증의 반복 사이클을 활용합니다.</div>
+            <div class="check-title">Plan Large-Scale Refactoring</div>
+            <div class="check-desc">Use the iterative cycle: Plan Mode, step-by-step execution, and test verification.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.6 성능 최적화</div>
+      <div class="section-title">3.6 Performance Optimization</div>
       <div class="checklist">
         <div class="check-item" data-id="a16">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">컨텍스트 윈도우 관리하기</div>
-            <div class="check-desc">대화가 길어지면 <code>/clear</code>로 초기화하고, 필요한 컨텍스트만 제공하여 효율을 높입니다.</div>
+            <div class="check-title">Manage the Context Window</div>
+            <div class="check-desc">Use <code>/clear</code> when conversations get long, and provide only the necessary context for better efficiency.</div>
           </div>
         </div>
         <div class="check-item" data-id="a17">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">CLAUDE.md 최적화하기</div>
-            <div class="check-desc">불필요한 정보를 제거하고 핵심 지침만 간결하게 유지합니다 (200줄 이내 권장).</div>
+            <div class="check-title">Optimize CLAUDE.md</div>
+            <div class="check-desc">Remove unnecessary information and keep only essential instructions (recommended under 200 lines).</div>
           </div>
         </div>
         <div class="check-item" data-id="a18">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">모델 선택 전략 이해하기</div>
-            <div class="check-desc">간단한 작업은 Haiku, 복잡한 작업은 Opus를 사용합니다. <code>/model</code>로 전환 가능합니다.</div>
+            <div class="check-title">Understand Model Selection Strategy</div>
+            <div class="check-desc">Use Haiku for simple tasks and Opus for complex ones. Switch with <code>/model</code>.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.7 보안과 권한 관리</div>
+      <div class="section-title">3.7 Security and Permissions</div>
       <div class="checklist">
         <div class="check-item" data-id="a19">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">권한 모드 설정하기</div>
-            <div class="check-desc">자동 허용할 도구와 매번 확인할 도구를 <code>.claude/settings.json</code>에서 세밀하게 제어합니다.</div>
+            <div class="check-title">Configure Permission Modes</div>
+            <div class="check-desc">Fine-tune which tools are auto-allowed and which require confirmation in <code>.claude/settings.json</code>.</div>
           </div>
         </div>
         <div class="check-item" data-id="a20">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">민감 파일 보호 및 팀 보안 정책 수립</div>
-            <div class="check-desc"><code>.env</code>, 인증 키 등을 보호하고, 팀원들이 안전하게 사용할 수 있는 가이드라인을 만듭니다.</div>
+            <div class="check-title">Protect Sensitive Files and Establish Team Security Policies</div>
+            <div class="check-desc">Protect <code>.env</code> files and auth keys, and create guidelines for safe usage across the team.</div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="section">
-      <div class="section-title">3.8 팀 협업 워크플로우</div>
+      <div class="section-title">3.8 Team Collaboration Workflows</div>
       <div class="checklist">
         <div class="check-item" data-id="a21">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">코드 리뷰 자동화 구축하기</div>
-            <div class="check-desc">PR 생성 시 자동으로 Claude가 리뷰하는 워크플로우를 설정합니다.</div>
+            <div class="check-title">Build Automated Code Review</div>
+            <div class="check-desc">Set up a workflow where Claude automatically reviews PRs when they are created.</div>
           </div>
         </div>
         <div class="check-item" data-id="a22">
           <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           <div class="check-content">
-            <div class="check-title">문서화 자동화 구축하기</div>
-            <div class="check-desc">코드 변경 시 관련 문서를 자동으로 업데이트하는 프로세스를 구축합니다.</div>
+            <div class="check-title">Build Automated Documentation</div>
+            <div class="check-desc">Create a process that automatically updates related documentation when code changes.</div>
           </div>
         </div>
       </div>
@@ -962,19 +962,19 @@
 
   <!-- Tips -->
   <div class="tips">
-    <h3>학습 팁</h3>
+    <h3>Study Tips</h3>
     <ul>
-      <li>매일 조금씩 사용하세요 — 한 번에 모든 기능을 익히려 하지 말고, 매일 한두 가지씩 시도하세요.</li>
-      <li>실제 프로젝트에 적용하세요 — 연습용 프로젝트보다 실제 업무에 적용할 때 가장 빠르게 배웁니다.</li>
-      <li>실패를 두려워하지 마세요 — Git이 있으므로 언제든 되돌릴 수 있습니다.</li>
-      <li>잘 작동한 프롬프트를 기록하세요 — 나만의 노하우가 됩니다.</li>
-      <li>커뮤니티를 활용하세요 — GitHub Issues, 포럼 등에서 다른 사용자의 활용법을 참고하세요.</li>
+      <li>Practice a little every day -- don't try to learn everything at once; try one or two new things each day.</li>
+      <li>Apply it to real projects -- you learn fastest when using it on actual work, not toy projects.</li>
+      <li>Don't be afraid to fail -- Git has your back, so you can always roll back.</li>
+      <li>Keep a log of prompts that worked well -- they become your personal playbook.</li>
+      <li>Leverage the community -- check GitHub Issues, forums, and other users' tips for inspiration.</li>
     </ul>
   </div>
 </div>
 
 <div class="footer">
-  <p>AKDS Claude Code Study App &nbsp;|&nbsp; <a href="https://docs.anthropic.com/en/docs/claude-code" target="_blank">공식 문서</a> &nbsp;|&nbsp; <a href="https://github.com/anthropics/claude-code" target="_blank">GitHub</a></p>
+  <p>AKDS Claude Code Study App &nbsp;|&nbsp; <a href="https://docs.anthropic.com/en/docs/claude-code" target="_blank">Docs</a> &nbsp;|&nbsp; <a href="https://github.com/anthropics/claude-code" target="_blank">GitHub</a></p>
 </div>
 
 <script>
@@ -1053,7 +1053,7 @@
   }
 
   function resetProgress() {
-    if (confirm('진행 상황을 모두 초기화하시겠습니까?')) {
+    if (confirm('Are you sure you want to reset all progress?')) {
       localStorage.removeItem(STORAGE_KEY);
       allItems.forEach(item => item.classList.remove('checked'));
       updateCounts();
